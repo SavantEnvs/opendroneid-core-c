@@ -1,0 +1,9 @@
+project: savantenvs/opendroneid-core-c
+target: fuzz_cn46750
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_cn46750/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_cn46750
+    libfuzzer: true
+    timeout: 5

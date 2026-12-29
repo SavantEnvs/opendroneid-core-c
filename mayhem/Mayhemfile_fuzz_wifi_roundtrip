@@ -1,0 +1,9 @@
+project: savantenvs/opendroneid-core-c
+target: fuzz_wifi_roundtrip
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_wifi_roundtrip/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_wifi_roundtrip
+    libfuzzer: true
+    timeout: 5

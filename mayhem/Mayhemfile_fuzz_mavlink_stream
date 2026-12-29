@@ -1,0 +1,9 @@
+project: savantenvs/opendroneid-core-c
+target: fuzz_mavlink_stream
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_mavlink_stream/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_mavlink_stream
+    libfuzzer: true
+    timeout: 5
